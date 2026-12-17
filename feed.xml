@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Adelaide Hills Foundation</title>
+    <link href="https://rhysau.github.io/adelaide-hills-foundation-demo/feed.xml" rel="self" />
+    <link href="https://rhysau.github.io/adelaide-hills-foundation-demo" />
+    <updated>2026-12-15T16:28:44+10:30</updated>
+    <author>
+        <name>Rhys Jarrett</name>
+    </author>
+    <id>https://rhysau.github.io/adelaide-hills-foundation-demo</id>
+
+    <entry>
+        <title>A new chapter for the Adelaide Hills</title>
+        <author>
+            <name>Rhys Jarrett</name>
+        </author>
+        <link href="https://rhysau.github.io/adelaide-hills-foundation-demo/stories/a-new-chapter-for-the-adelaide-hills/"/>
+        <id>https://rhysau.github.io/adelaide-hills-foundation-demo/stories/a-new-chapter-for-the-adelaide-hills/</id>
+        <media:content url="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/4/sample-story-new-chapter.png" medium="image" />
+
+        <updated>2026-12-15T16:28:01+10:30</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/4/sample-story-new-chapter.png" alt="Abstract contour artwork of rolling hills" />
+                    Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates. Every community has a story worth telling, and the&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/4/sample-story-new-chapter.png" class="type:primaryImage" alt="Abstract contour artwork of rolling hills" /></p>
+                <p><em>Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates.</em></p>
+<p>Every community has a story worth telling, and the Adelaide Hills is no exception. This sample story shows how a news item looks on the site: a headline, an introduction, a photograph and a few sections of text.</p>
+<h2>Rooted here</h2>
+<p>The Foundation exists to support the people and places of the Adelaide Hills. That means listening first, then working alongside local organisations and residents on the things that matter to them.</p>
+<blockquote><p>Community foundations are built on relationships, patience and a long view of what a place needs to thrive.</p></blockquote>
+<h2>Growing together</h2>
+<p>This space is ready for confirmed updates. A story can be short, or it can use headings, quotes and lists like this one to make the important parts easy to follow.</p>
+<ul>
+<li>News and announcements from the Foundation</li>
+<li>Stories from projects and partnerships</li>
+<li>Invitations to get involved</li>
+</ul>
+<p>To change this text, open <strong>Posts</strong> in Publii and edit the story in the visual editor.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Caring for the places that hold us</title>
+        <author>
+            <name>Rhys Jarrett</name>
+        </author>
+        <link href="https://rhysau.github.io/adelaide-hills-foundation-demo/stories/caring-for-the-places-that-hold-us/"/>
+        <id>https://rhysau.github.io/adelaide-hills-foundation-demo/stories/caring-for-the-places-that-hold-us/</id>
+        <media:content url="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/5/sample-story-places.png" medium="image" />
+
+        <updated>2026-12-13T16:28:01+10:30</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/5/sample-story-places.png" alt="Abstract landscape artwork with contour lines" />
+                    Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates. The Hills are shaped by their landscape: the ridges,&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/5/sample-story-places.png" class="type:primaryImage" alt="Abstract landscape artwork with contour lines" /></p>
+                <p><em>Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates.</em></p>
+<p>The Hills are shaped by their landscape: the ridges, the creeks, the stands of trees and the working land between them. Looking after those places is part of looking after the community.</p>
+<h2>A shared responsibility</h2>
+<p>Sample text like this can describe a project, an event or a partnership once the details are confirmed. Keep the language plain and specific, and add a photograph that shows the place or the people involved.</p>
+<h2>What a story can include</h2>
+<ul>
+<li>What happened, in one or two sentences</li>
+<li>Who was involved and why it mattered</li>
+<li>What comes next, if anything</li>
+</ul>
+<p>This sample uses the same layout as every other story, so the site stays consistent as real updates are added.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Small grants, lasting local impact</title>
+        <author>
+            <name>Rhys Jarrett</name>
+        </author>
+        <link href="https://rhysau.github.io/adelaide-hills-foundation-demo/stories/small-grants-lasting-local-impact/"/>
+        <id>https://rhysau.github.io/adelaide-hills-foundation-demo/stories/small-grants-lasting-local-impact/</id>
+        <media:content url="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/6/sample-story-grants.png" medium="image" />
+
+        <updated>2026-12-11T16:28:01+10:30</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/6/sample-story-grants.png" alt="Abstract seed and growth artwork" />
+                    Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates. Community foundations are designed to turn local generosity into&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/6/sample-story-grants.png" class="type:primaryImage" alt="Abstract seed and growth artwork" /></p>
+                <p><em>Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates.</em></p>
+<p>Community foundations are designed to turn local generosity into long-term support. This sample story is a placeholder for updates about grantmaking, once the program details have been confirmed by the Foundation.</p>
+<h2>Why it takes time</h2>
+<p>Good grantmaking starts with listening. It means understanding what local groups already do well, and finding the places where a modest contribution can make a lasting difference.</p>
+<blockquote><p>The aim is not simply to fund activity, but to strengthen the relationships and capacity that keep a community going.</p></blockquote>
+<h2>Ready for real detail</h2>
+<p>When there is confirmed news, replace this copy with the specifics: the purpose of the program, who can apply and how decisions are made. Until then, this page demonstrates the look of a longer story.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Listening across the Hills</title>
+        <author>
+            <name>Rhys Jarrett</name>
+        </author>
+        <link href="https://rhysau.github.io/adelaide-hills-foundation-demo/stories/listening-across-the-hills/"/>
+        <id>https://rhysau.github.io/adelaide-hills-foundation-demo/stories/listening-across-the-hills/</id>
+        <media:content url="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/7/sample-story-listening.png" medium="image" />
+
+        <updated>2026-12-09T16:28:01+10:30</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/7/sample-story-listening.png" alt="Abstract artwork of connected paths and people" />
+                    Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates. A foundation that wants to be useful has to&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/7/sample-story-listening.png" class="type:primaryImage" alt="Abstract artwork of connected paths and people" /></p>
+                <p><em>Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates.</em></p>
+<p>A foundation that wants to be useful has to listen first. This sample story stands in for updates about community conversations, local priorities and the people who take part.</p>
+<h2>Starting with conversation</h2>
+<p>Listening can look simple: a conversation, a visit, a question asked in good faith. Done well, it builds the trust that makes later work possible.</p>
+<h2>What we would share here</h2>
+<ul>
+<li>Where conversations have taken place</li>
+<li>What has been heard, in general terms</li>
+<li>How that shapes what happens next</li>
+</ul>
+<p>Use the visual editor in Publii to replace this text when confirmed updates are ready. The layout, typography and sharing controls will stay the same.</p>
+            ]]>
+        </content>
+    </entry>
+</feed>

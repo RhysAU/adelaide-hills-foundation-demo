@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://rhysau.github.io/adelaide-hills-foundation-demo/sitemap.xml

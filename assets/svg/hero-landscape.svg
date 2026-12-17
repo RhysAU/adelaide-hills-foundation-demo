@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1050" role="img" aria-label="Layered hills, a warm sun and winding paths in the Adelaide Hills">
+    <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f7efdf"/>
+            <stop offset=".55" stop-color="#e8efe0"/>
+            <stop offset="1" stop-color="#cfe8dc"/>
+        </linearGradient>
+        <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#bfe4d0"/>
+            <stop offset="1" stop-color="#97be91"/>
+        </linearGradient>
+        <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#5da188"/>
+            <stop offset="1" stop-color="#006c5f"/>
+        </linearGradient>
+        <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1f5543"/>
+            <stop offset="1" stop-color="#0d2d24"/>
+        </linearGradient>
+        <linearGradient id="road" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#f6e9d2"/>
+            <stop offset="1" stop-color="#e8d9bf"/>
+        </linearGradient>
+        <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r=".7" fill="#184939" opacity=".12"/>
+        </pattern>
+        <clipPath id="frame">
+            <rect width="900" height="1050"/>
+        </clipPath>
+    </defs>
+
+    <g clip-path="url(#frame)">
+        <rect width="900" height="1050" fill="url(#sky)"/>
+
+        <circle cx="692" cy="238" r="108" fill="#febb36"/>
+        <circle cx="692" cy="238" r="150" fill="#febb36" opacity=".14"/>
+        <circle cx="692" cy="238" r="204" fill="#febb36" opacity=".06"/>
+
+        <path d="M-50 425c150-111 245-146 351-107 84 31 120 99 213 96 94-3 163-71 436-53v285H-50V425Z" fill="#d1ddcd" opacity=".8"/>
+        <path d="M-40 482c135-84 239-104 345-69 97 32 147 99 252 96 105-3 188-84 386-67v223H-40V482Z" fill="url(#far)"/>
+
+        <path d="M-40 617c122-95 224-122 331-89 110 34 162 118 288 124 129 6 208-66 361-48v188H-40V617Z" fill="url(#mid)"/>
+
+        <path d="M-40 747c188-57 311-45 426 10 95 46 168 60 278 24 105-35 183-41 276-17v286H-40V747Z" fill="url(#near)"/>
+
+        <path d="M430 1050c-18-104 8-190 56-258 42-60 92-99 151-134-72 63-113 119-129 182-16 63-4 133 22 210h-100Z" fill="url(#road)" opacity=".94"/>
+
+        <path d="M-40 871c169-43 298-34 396 12 94 44 181 51 291 12 119-42 195-49 293-26v65c-92-19-169-10-276 30-104 39-200 33-304-14-104-47-226-57-400-12v-67Z" fill="#0a241c" opacity=".34"/>
+
+        <g fill="none" stroke="#f6e9d2" stroke-linecap="round" opacity=".34">
+            <path d="M-20 568c128-54 221-54 313-18 94 37 153 84 245 77 102-8 163-67 382-63" stroke-width="1.5"/>
+            <path d="M-20 618c129-45 224-43 314-8 93 36 153 78 246 70 102-9 166-61 380-58" stroke-width="1.2"/>
+            <path d="M-20 671c130-37 226-34 317 1 91 34 151 70 244 62 100-8 165-54 379-53" stroke-width="1"/>
+        </g>
+
+        <g>
+            <g transform="translate(142 656)">
+                <path d="M0 116V18" stroke="#123b2f" stroke-width="7" stroke-linecap="round"/>
+                <path d="M0 56C-35 56-52 34-52 6-20 6 0 28 0 56Z" fill="#006c5f"/>
+                <path d="M2 37c28 0 42-18 42-42C18-5 2 13 2 37Z" fill="#97be91"/>
+                <path d="M-2 84c25 0 37-16 37-37-25 0-37 16-37 37Z" fill="#febb36" opacity=".9"/>
+            </g>
+            <g transform="translate(776 736) scale(1.25)">
+                <path d="M0 116V18" stroke="#0b2a20" stroke-width="6" stroke-linecap="round"/>
+                <path d="M0 52C-31 52-47 32-47 7-18 7 0 27 0 52Z" fill="#184939"/>
+                <path d="M2 34c25 0 38-17 38-39C16-5 2 11 2 34Z" fill="#97be91"/>
+            </g>
+            <g transform="translate(690 832) scale(.9)">
+                <path d="M0 100V14" stroke="#0b2a20" stroke-width="5" stroke-linecap="round"/>
+                <path d="M0 46C-27 46-40 28-40 5-15 5 0 23 0 46Z" fill="#006c5f"/>
+                <path d="M2 30c22 0 33-14 33-33C14-3 2 11 2 30Z" fill="#d9772f"/>
+            </g>
+            <g transform="translate(300 806) scale(.72)">
+                <path d="M0 100V14" stroke="#0b2a20" stroke-width="6" stroke-linecap="round"/>
+                <path d="M0 50C-29 50-43 31-43 6-16 6 0 25 0 50Z" fill="#184939"/>
+                <path d="M2 32c24 0 36-16 36-36C15-4 2 12 2 32Z" fill="#97be91"/>
+            </g>
+        </g>
+
+        <g opacity=".24" fill="none" stroke="#f8f1e2" stroke-width="1.1">
+            <path d="M600 1050c14-87 49-157 105-209 33-31 68-51 108-68-48 34-82 69-101 110-21 43-27 101-18 167"/>
+            <path d="M628 1050c13-72 43-131 90-176 29-28 61-48 97-63-42 32-72 65-90 101-19 37-27 86-23 138"/>
+        </g>
+
+        <rect width="900" height="1050" fill="url(#grain)" opacity=".3"/>
+    </g>
+</svg>

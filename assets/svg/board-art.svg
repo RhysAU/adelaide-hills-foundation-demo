@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Abstract linked leaves representing a connected board and community">
+    <defs>
+        <linearGradient id="bsky" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#fbf4e5"/>
+            <stop offset="1" stop-color="#d1ddcd"/>
+        </linearGradient>
+        <linearGradient id="bleaf" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#97be91"/>
+            <stop offset="1" stop-color="#006c5f"/>
+        </linearGradient>
+    </defs>
+    <rect width="900" height="900" fill="url(#bsky)"/>
+    <circle cx="720" cy="180" r="86" fill="#febb36"/>
+    <g fill="none" stroke="#184939" stroke-width="1.2" opacity=".35">
+        <path d="M70 300c150-50 270-45 380 15s210 75 380 20"/>
+        <path d="M42 352c160-45 287-37 400 24s218 68 398 9"/>
+        <path d="M20 405c170-38 303-27 420 34s225 60 420-2"/>
+        <path d="M0 460c180-30 320-15 440 45s232 50 440-14"/>
+    </g>
+
+    <g fill="none" stroke="#184939" stroke-width="1.2" opacity=".5">
+        <path d="M235 342 405 235l174 107-6 202-174 106-170-108 6-200Z"/>
+        <path d="M450 502v178M405 235l-1-96M579 342l97-53M235 342l-91-49M405 650l-96 55M573 650l96 55"/>
+    </g>
+
+    <g>
+        <circle cx="235" cy="342" r="50" fill="#184939"/>
+        <path d="M209 342c9-24 20-36 36-36s27 12 36 36c-24 11-48 11-72 0Z" fill="#d1ddcd"/>
+        <circle cx="235" cy="320" r="13" fill="#febb36"/>
+    </g>
+    <g>
+        <circle cx="405" cy="235" r="50" fill="#006c5f"/>
+        <path d="M379 235c9-24 20-36 36-36s27 12 36 36c-24 11-48 11-72 0Z" fill="#f6e9d2"/>
+        <circle cx="405" cy="213" r="13" fill="#97be91"/>
+    </g>
+    <g>
+        <circle cx="579" cy="342" r="50" fill="#d9772f"/>
+        <path d="M553 342c9-24 20-36 36-36s27 12 36 36c-24 11-48 11-72 0Z" fill="#f6e9d2"/>
+        <circle cx="579" cy="320" r="13" fill="#febb36"/>
+    </g>
+    <g>
+        <circle cx="405" cy="650" r="50" fill="#febb36"/>
+        <path d="M379 650c9-24 20-36 36-36s27 12 36 36c-24 11-48 11-72 0Z" fill="#184939"/>
+        <circle cx="405" cy="628" r="13" fill="#006c5f"/>
+    </g>
+    <g>
+        <circle cx="235" cy="650" r="34" fill="#97be91"/>
+        <path d="M217 650c6-16 13-24 24-24s18 8 24 24c-16 7-32 7-48 0Z" fill="#184939"/>
+    </g>
+    <g>
+        <circle cx="573" cy="650" r="34" fill="#006c5f"/>
+        <path d="M555 650c6-16 13-24 24-24s18 8 24 24c-16 7-32 7-48 0Z" fill="#f6e9d2"/>
+    </g>
+
+    <g opacity=".18" fill="none" stroke="#184939" stroke-width="1">
+        <path d="M405 800c-92 0-167-75-167-167s75-167 167-167 167 75 167 167-75 167-167 167Z"/>
+        <path d="M405 750c-64 0-117-53-117-117s53-117 117-117 117 53 117 117-53 117-117 117Z"/>
+    </g>
+</svg>

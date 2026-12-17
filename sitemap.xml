@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://rhysau.github.io/adelaide-hills-foundation-demo/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://rhysau.github.io/adelaide-hills-foundation-demo/</loc>
+</url>
+<url>
+<loc>https://rhysau.github.io/adelaide-hills-foundation-demo/stories/a-new-chapter-for-the-adelaide-hills/</loc>
+<lastmod>2026-12-15T16:28:39+10:30</lastmod>
+<image:image>
+<image:loc>https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/4/sample-story-new-chapter.png</image:loc>
+<image:title><![CDATA[Abstract contour artwork of rolling hills]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://rhysau.github.io/adelaide-hills-foundation-demo/stories/caring-for-the-places-that-hold-us/</loc>
+<lastmod>2026-12-15T16:28:40+10:30</lastmod>
+<image:image>
+<image:loc>https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/5/sample-story-places.png</image:loc>
+<image:title><![CDATA[Abstract landscape artwork with contour lines]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://rhysau.github.io/adelaide-hills-foundation-demo/stories/listening-across-the-hills/</loc>
+<lastmod>2026-12-15T16:28:44+10:30</lastmod>
+<image:image>
+<image:loc>https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/7/sample-story-listening.png</image:loc>
+<image:title><![CDATA[Abstract artwork of connected paths and people]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://rhysau.github.io/adelaide-hills-foundation-demo/stories/small-grants-lasting-local-impact/</loc>
+<lastmod>2026-12-15T16:28:42+10:30</lastmod>
+<image:image>
+<image:loc>https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/6/sample-story-grants.png</image:loc>
+<image:title><![CDATA[Abstract seed and growth artwork]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://rhysau.github.io/adelaide-hills-foundation-demo/about/</loc>
+<lastmod>2026-12-10T13:42:21+10:30</lastmod>
+</url>
+<url>
+<loc>https://rhysau.github.io/adelaide-hills-foundation-demo/about/board/</loc>
+</url>
+<url>
+<loc>https://rhysau.github.io/adelaide-hills-foundation-demo/contact/</loc>
+<lastmod>2026-12-10T13:42:30+10:30</lastmod>
+</url>
+</urlset>

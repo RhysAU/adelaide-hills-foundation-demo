@@ -1,0 +1,74 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Adelaide Hills Foundation",
+    "description": "",
+    "home_page_url": "https://rhysau.github.io/adelaide-hills-foundation-demo",
+    "feed_url": "https://rhysau.github.io/adelaide-hills-foundation-demo/feed.json",
+    "user_comment": "",
+    "icon": "https://rhysau.github.io/adelaide-hills-foundation-demo/media/website/AHF-Rhys_tweek-1750x961.webp",
+    "author": {
+        "name": "Rhys Jarrett"
+    },
+    "items": [
+        {
+            "id": "https://rhysau.github.io/adelaide-hills-foundation-demo/stories/a-new-chapter-for-the-adelaide-hills/",
+            "url": "https://rhysau.github.io/adelaide-hills-foundation-demo/stories/a-new-chapter-for-the-adelaide-hills/",
+            "title": "A new chapter for the Adelaide Hills",
+            "summary": "Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates. Every community has a story worth telling, and the&hellip;",
+            "content_html": "<p><em>Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates.</em></p>\n<p>Every community has a story worth telling, and the Adelaide Hills is no exception. This sample story shows how a news item looks on the site: a headline, an introduction, a photograph and a few sections of text.</p>\n<h2>Rooted here</h2>\n<p>The Foundation exists to support the people and places of the Adelaide Hills. That means listening first, then working alongside local organisations and residents on the things that matter to them.</p>\n<blockquote><p>Community foundations are built on relationships, patience and a long view of what a place needs to thrive.</p></blockquote>\n<h2>Growing together</h2>\n<p>This space is ready for confirmed updates. A story can be short, or it can use headings, quotes and lists like this one to make the important parts easy to follow.</p>\n<ul>\n<li>News and announcements from the Foundation</li>\n<li>Stories from projects and partnerships</li>\n<li>Invitations to get involved</li>\n</ul>\n<p>To change this text, open <strong>Posts</strong> in Publii and edit the story in the visual editor.</p>",
+            "image": "https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/4/sample-story-new-chapter.png",
+            "author": {
+                "name": "Rhys Jarrett"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-15T16:28:01+10:30",
+            "date_modified": "2026-12-15T16:28:39+10:30"
+        },
+        {
+            "id": "https://rhysau.github.io/adelaide-hills-foundation-demo/stories/caring-for-the-places-that-hold-us/",
+            "url": "https://rhysau.github.io/adelaide-hills-foundation-demo/stories/caring-for-the-places-that-hold-us/",
+            "title": "Caring for the places that hold us",
+            "summary": "Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates. The Hills are shaped by their landscape: the ridges,&hellip;",
+            "content_html": "<p><em>Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates.</em></p>\n<p>The Hills are shaped by their landscape: the ridges, the creeks, the stands of trees and the working land between them. Looking after those places is part of looking after the community.</p>\n<h2>A shared responsibility</h2>\n<p>Sample text like this can describe a project, an event or a partnership once the details are confirmed. Keep the language plain and specific, and add a photograph that shows the place or the people involved.</p>\n<h2>What a story can include</h2>\n<ul>\n<li>What happened, in one or two sentences</li>\n<li>Who was involved and why it mattered</li>\n<li>What comes next, if anything</li>\n</ul>\n<p>This sample uses the same layout as every other story, so the site stays consistent as real updates are added.</p>",
+            "image": "https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/5/sample-story-places.png",
+            "author": {
+                "name": "Rhys Jarrett"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-13T16:28:01+10:30",
+            "date_modified": "2026-12-15T16:28:40+10:30"
+        },
+        {
+            "id": "https://rhysau.github.io/adelaide-hills-foundation-demo/stories/small-grants-lasting-local-impact/",
+            "url": "https://rhysau.github.io/adelaide-hills-foundation-demo/stories/small-grants-lasting-local-impact/",
+            "title": "Small grants, lasting local impact",
+            "summary": "Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates. Community foundations are designed to turn local generosity into&hellip;",
+            "content_html": "<p><em>Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates.</em></p>\n<p>Community foundations are designed to turn local generosity into long-term support. This sample story is a placeholder for updates about grantmaking, once the program details have been confirmed by the Foundation.</p>\n<h2>Why it takes time</h2>\n<p>Good grantmaking starts with listening. It means understanding what local groups already do well, and finding the places where a modest contribution can make a lasting difference.</p>\n<blockquote><p>The aim is not simply to fund activity, but to strengthen the relationships and capacity that keep a community going.</p></blockquote>\n<h2>Ready for real detail</h2>\n<p>When there is confirmed news, replace this copy with the specifics: the purpose of the program, who can apply and how decisions are made. Until then, this page demonstrates the look of a longer story.</p>",
+            "image": "https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/6/sample-story-grants.png",
+            "author": {
+                "name": "Rhys Jarrett"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-11T16:28:01+10:30",
+            "date_modified": "2026-12-15T16:28:42+10:30"
+        },
+        {
+            "id": "https://rhysau.github.io/adelaide-hills-foundation-demo/stories/listening-across-the-hills/",
+            "url": "https://rhysau.github.io/adelaide-hills-foundation-demo/stories/listening-across-the-hills/",
+            "title": "Listening across the Hills",
+            "summary": "Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates. A foundation that wants to be useful has to&hellip;",
+            "content_html": "<p><em>Sample story &mdash; this is placeholder copy included with the theme to demonstrate how news appears on the site. Replace it with confirmed Foundation updates.</em></p>\n<p>A foundation that wants to be useful has to listen first. This sample story stands in for updates about community conversations, local priorities and the people who take part.</p>\n<h2>Starting with conversation</h2>\n<p>Listening can look simple: a conversation, a visit, a question asked in good faith. Done well, it builds the trust that makes later work possible.</p>\n<h2>What we would share here</h2>\n<ul>\n<li>Where conversations have taken place</li>\n<li>What has been heard, in general terms</li>\n<li>How that shapes what happens next</li>\n</ul>\n<p>Use the visual editor in Publii to replace this text when confirmed updates are ready. The layout, typography and sharing controls will stay the same.</p>",
+            "image": "https://rhysau.github.io/adelaide-hills-foundation-demo/media/posts/7/sample-story-listening.png",
+            "author": {
+                "name": "Rhys Jarrett"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-09T16:28:01+10:30",
+            "date_modified": "2026-12-15T16:28:44+10:30"
+        }
+    ]
+}

@@ -1,0 +1,545 @@
+/* Hallmark · Adelaide Hills Foundation — editor stylesheet (WYSIWYG iframe) */
+
+/* Editor palette tokens */
+:root {
+    --ed-brand: #184939;
+    --ed-brand-2: #006c5f;
+    --ed-heading: #123b2f;
+    --ed-text: #33483f;
+    --ed-muted: #5f6f66;
+    --ed-bg: #faf6ee;
+    --ed-surface: #fbf6ea;
+    --ed-surface-2: #f1ece2;
+    --ed-surface-3: #e7efe3;
+    --ed-line: rgba(24, 73, 57, 0.16);
+    --ed-line-strong: rgba(24, 73, 57, 0.32);
+    --ed-accent: #febb36;
+    --ed-accent-text: #8a5800;
+    --ed-accent-ink: #2b2411;
+    --ed-tangerine: #ff7240;
+    --ed-tangerine-soft: #ffe3d9;
+    --ed-sage: #97be91;
+    --ed-sky-soft: #def9f8;
+    --ed-sky-ink: #086b67;
+    --ed-code-bg: #0d2b22;
+    --ed-code-ink: #e7f0e5;
+}
+
+@font-face {
+    font-family: "Bebas Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../dynamic/fonts/bebasneue/bebasneue.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("../dynamic/fonts/inter/inter.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Inter";
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("../dynamic/fonts/inter/inter-italic.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    font-style: italic;
+    font-weight: 400 900;
+    font-display: swap;
+    src: url("../dynamic/fonts/playfairdisplay/playfairdisplay-italic.woff2") format("woff2");
+}
+
+body#tinymce,
+body.hugrte {
+    background: var(--ed-bg);
+    color: var(--ed-text);
+    font-family: var(--ed-font-body);
+    font-size: 17px;
+    line-height: 1.78;
+    margin: 0 auto;
+    max-width: 44rem;
+    padding: 1.75rem 2rem 3rem;
+    -webkit-font-smoothing: antialiased;
+}
+
+body#tinymce > *:first-child,
+body.hugrte > *:first-child {
+    margin-top: 0;
+}
+
+body#tinymce p,
+body.hugrte p {
+    margin: 0 0 1.4em;
+}
+
+body#tinymce a,
+body.hugrte a {
+    color: var(--ed-brand-2);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+}
+
+body#tinymce a:focus-visible,
+body.hugrte a:focus-visible {
+    outline: 2px solid var(--ed-brand-2);
+    outline-offset: 2px;
+}
+
+body#tinymce a:active,
+body.hugrte a:active {
+    color: var(--ed-heading);
+}
+
+body#tinymce strong,
+body#tinymce b,
+body.hugrte strong,
+body.hugrte b {
+    color: var(--ed-heading);
+    font-weight: 700;
+}
+
+body#tinymce h1,
+body#tinymce h2,
+body#tinymce h3,
+body#tinymce h4,
+body#tinymce h5,
+body#tinymce h6,
+body.hugrte h1,
+body.hugrte h2,
+body.hugrte h3,
+body.hugrte h4,
+body.hugrte h5,
+body.hugrte h6 {
+    color: var(--ed-heading);
+    font-family: var(--ed-font-display);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.05;
+    margin: 1.75em 0 0.5em;
+    text-transform: uppercase;
+}
+
+body#tinymce h1,
+body.hugrte h1 {
+    font-size: 3.4rem;
+}
+
+body#tinymce h2,
+body.hugrte h2 {
+    font-size: 3rem;
+}
+
+body#tinymce h3,
+body.hugrte h3 {
+    font-size: 2.3rem;
+}
+
+body#tinymce h4,
+body.hugrte h4 {
+    font-family: var(--ed-font-body);
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-transform: none;
+}
+
+body#tinymce h5,
+body#tinymce h6,
+body.hugrte h5,
+body.hugrte h6 {
+    font-family: var(--ed-font-body);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    line-height: 1.5;
+}
+
+body#tinymce ul,
+body#tinymce ol,
+body.hugrte ul,
+body.hugrte ol {
+    margin: 1.4em 0;
+    padding-left: 1.5rem;
+}
+
+body#tinymce ul li,
+body.hugrte ul li {
+    list-style: disc;
+    margin-bottom: 0.45em;
+}
+
+body#tinymce ol li,
+body.hugrte ol li {
+    list-style: decimal;
+    margin-bottom: 0.45em;
+}
+
+body#tinymce li::marker,
+body.hugrte li::marker {
+    color: var(--ed-accent-text);
+    font-weight: 700;
+}
+
+body#tinymce h1,
+body.hugrte h1 {
+    text-wrap: balance;
+}
+
+body#tinymce h2,
+body.hugrte h2 {
+    text-wrap: balance;
+}
+
+body#tinymce h3,
+body.hugrte h3 {
+    text-wrap: balance;
+}
+
+    border-bottom: 1px solid var(--ed-sage);
+    border-top: 1px solid var(--ed-sage);
+    color: var(--ed-heading);
+    font-family: var(--ed-font-quote);
+    font-size: 1.5rem;
+    font-style: italic;
+    line-height: 1.45;
+    margin: 2em 0;
+    padding: 0.9em 0;
+}
+
+body#tinymce blockquote p,
+body.hugrte blockquote p {
+    margin: 0;
+}
+
+body#tinymce figure.blockquote figcaption,
+body.hugrte figure.blockquote figcaption {
+    color: var(--ed-muted);
+    font-family: var(--ed-font-body);
+    font-size: 0.68rem;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    margin-top: 0.9rem;
+}
+
+body#tinymce hr,
+body.hugrte hr {
+    border: 0;
+    border-top: 1px solid var(--ed-line-strong);
+    margin: 2.5em 0;
+}
+
+body#tinymce hr.separator--dots,
+body.hugrte hr.separator--dots {
+    background: none;
+    border: 0;
+    color: var(--ed-accent-text);
+    height: auto;
+    text-align: center;
+}
+
+body#tinymce hr.separator--dots::before,
+body.hugrte hr.separator--dots::before {
+    content: "• • •";
+    letter-spacing: 0.6em;
+}
+
+body#tinymce img,
+body.hugrte img {
+    border-radius: 10px;
+    height: auto;
+    max-width: 100%;
+}
+
+body#tinymce figure,
+body.hugrte figure {
+    margin: 2em 0;
+}
+
+body#tinymce figcaption,
+body.hugrte figcaption {
+    color: var(--ed-muted);
+    font-size: 0.72rem;
+    line-height: 1.5;
+    margin-top: 0.55rem;
+    text-align: center;
+}
+
+body#tinymce .post__image--wide,
+body.hugrte .post__image--wide {
+    margin-left: -3rem;
+    margin-right: -3rem;
+    max-width: none;
+}
+
+body#tinymce .post__image--full,
+body.hugrte .post__image--full {
+    margin-left: -2rem;
+    margin-right: -2rem;
+    max-width: none;
+}
+
+body#tinymce .post__image--full img,
+body.hugrte .post__image--full img {
+    border-radius: 0;
+    width: 100%;
+}
+
+body#tinymce .post__image--right,
+body.hugrte .post__image--right {
+    float: right;
+    margin: 0.5em 0 1.2em 1.5em;
+    max-width: 45%;
+}
+
+body#tinymce .post__image--left,
+body.hugrte .post__image--left {
+    float: left;
+    margin: 0.5em 1.5em 1.2em 0;
+    max-width: 45%;
+}
+
+body#tinymce .align-center,
+body.hugrte .align-center {
+    text-align: center;
+}
+
+body#tinymce .align-right,
+body.hugrte .align-right {
+    text-align: right;
+}
+
+body#tinymce .align-justify,
+body.hugrte .align-justify {
+    hyphens: auto;
+    text-align: justify;
+}
+
+body#tinymce table,
+body.hugrte table {
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin: 2em 0;
+    width: 100%;
+}
+
+body#tinymce th,
+body#tinymce td,
+body.hugrte th,
+body.hugrte td {
+    border-bottom: 1px solid var(--ed-line);
+    padding: 0.75rem 0.8rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+body#tinymce th,
+body.hugrte th {
+    background: var(--ed-surface-2);
+    color: var(--ed-heading);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+body#tinymce .table-bordered th,
+body#tinymce .table-bordered td,
+body.hugrte .table-bordered th,
+body.hugrte .table-bordered td {
+    border: 1px solid var(--ed-line-strong);
+}
+
+body#tinymce .table-striped tr:nth-child(2n) td,
+body.hugrte .table-striped tr:nth-child(2n) td {
+    background: var(--ed-surface-2);
+}
+
+body#tinymce .table-title th,
+body.hugrte .table-title th {
+    background: var(--ed-brand);
+    color: var(--ed-surface);
+}
+
+body#tinymce .lead,
+body#tinymce p.lead,
+body.hugrte .lead,
+body.hugrte p.lead {
+    color: var(--ed-heading);
+    font-size: 1.35rem;
+    line-height: 1.55;
+}
+
+body#tinymce .dropcap::first-letter,
+body.hugrte .dropcap::first-letter {
+    color: var(--ed-heading);
+    float: left;
+    font-family: var(--ed-font-display);
+    font-size: 4.4em;
+    line-height: 0.72;
+    padding: 0.07em 0.12em 0 0;
+}
+
+body#tinymce .ordered-list,
+body.hugrte .ordered-list {
+    counter-reset: ordered;
+    padding-left: 0;
+}
+
+body#tinymce .ordered-list li,
+body.hugrte .ordered-list li {
+    counter-increment: ordered;
+    list-style: none;
+    padding-left: 2.4rem;
+    position: relative;
+}
+
+body#tinymce .ordered-list li::before,
+body.hugrte .ordered-list li::before {
+    color: var(--ed-accent-text);
+    content: counter(ordered, decimal-leading-zero) ".";
+    font-size: 0.72rem;
+    font-weight: 700;
+    left: 0;
+    letter-spacing: 0.01em;
+    position: absolute;
+    top: 0.35em;
+}
+
+body#tinymce .msg,
+body.hugrte .msg {
+    background: var(--ed-surface-2);
+    border: 1px solid var(--ed-line);
+    border-radius: 9px;
+    font-size: 0.94rem;
+    margin: 2em 0;
+    padding: 1.15rem 1.35rem;
+}
+
+body#tinymce .msg--info,
+body.hugrte .msg--info {
+    background: var(--ed-sky-soft);
+    border-color: var(--ed-sky-ink);
+}
+
+body#tinymce .msg--success,
+body.hugrte .msg--success {
+    background: var(--ed-surface-3);
+    border-color: var(--ed-sage);
+}
+
+body#tinymce .msg--warning,
+body.hugrte .msg--warning {
+    background: var(--ed-tangerine-soft);
+    border-color: var(--ed-tangerine);
+}
+
+body#tinymce .post__toc,
+body.hugrte .post__toc {
+    background: var(--ed-surface-2);
+    border: 1px solid var(--ed-line);
+    border-radius: 9px;
+    font-size: 0.88rem;
+    margin: 2em 0;
+    padding: 1.25rem 1.4rem;
+}
+
+body#tinymce .post__toc h3,
+body.hugrte .post__toc h3 {
+    color: var(--ed-muted);
+    font-family: var(--ed-font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    margin: 0 0 0.75rem;
+}
+
+body#tinymce .post__toc ul,
+body.hugrte .post__toc ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+body#tinymce .post__toc li,
+body.hugrte .post__toc li {
+    list-style: decimal;
+    margin-bottom: 0.35rem;
+}
+
+body#tinymce .gallery-wrapper,
+body.hugrte .gallery-wrapper {
+    margin: 2em 0;
+}
+
+body#tinymce .gallery,
+body.hugrte .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -0.35rem;
+}
+
+body#tinymce .gallery__item,
+body.hugrte .gallery__item {
+    margin: 0;
+    padding: 0.35rem;
+    width: 33.3333%;
+}
+
+body#tinymce .gallery__item img,
+body.hugrte .gallery__item img {
+    border-radius: 0;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+body#tinymce .post__video,
+body#tinymce .post__iframe,
+body#tinymce .post__video iframe,
+body.hugrte .post__video,
+body.hugrte .post__iframe,
+body.hugrte .post__video iframe {
+    aspect-ratio: 16 / 9;
+    border: 0;
+    display: block;
+    width: 100%;
+}
+
+body#tinymce pre,
+body.hugrte pre {
+    background: var(--ed-code-bg);
+    border-radius: 9px;
+    color: var(--ed-code-ink);
+    font-size: 0.82rem;
+    line-height: 1.65;
+    overflow: auto;
+    padding: 1.25rem 1.4rem;
+}
+
+body#tinymce code,
+body.hugrte code {
+    background: var(--ed-surface-2);
+    border-radius: 0.3rem;
+    font-size: 0.88em;
+    padding: 0.12em 0.35em;
+}
+
+body#tinymce pre code,
+body.hugrte pre code {
+    background: none;
+    padding: 0;
+}
+
+body#tinymce ::selection,
+body.hugrte ::selection {
+    background: var(--ed-accent);
+    color: var(--ed-accent-ink);
+}

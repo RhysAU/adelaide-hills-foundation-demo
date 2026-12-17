@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 980" role="img" aria-label="A stylised Adelaide Hills landscape with trees and contour lines">
+    <defs>
+        <linearGradient id="msky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fbf4e5"/>
+            <stop offset="1" stop-color="#d1ddcd"/>
+        </linearGradient>
+        <linearGradient id="mhill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#97be91"/>
+            <stop offset="1" stop-color="#006c5f"/>
+        </linearGradient>
+        <linearGradient id="mnear" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#184939"/>
+            <stop offset="1" stop-color="#0d2d24"/>
+        </linearGradient>
+        <pattern id="mdots" width="7" height="7" patternUnits="userSpaceOnUse">
+            <circle cx="1.2" cy="1.2" r=".8" fill="#184939" opacity=".14"/>
+        </pattern>
+    </defs>
+    <rect width="880" height="980" fill="url(#msky)"/>
+    <circle cx="666" cy="220" r="94" fill="#febb36"/>
+    <circle cx="666" cy="220" r="134" fill="none" stroke="#febb36" stroke-width="1.4" opacity=".7"/>
+    <circle cx="666" cy="220" r="178" fill="none" stroke="#febb36" stroke-width="1" opacity=".35"/>
+
+    <path d="M-20 436c119-90 221-119 326-88 95 28 146 89 249 85 103-4 171-74 345-59v240H-20V436Z" fill="#d1ddcd"/>
+    <path d="M-20 512c123-74 226-96 329-64 98 31 150 91 254 87 104-4 179-74 337-58v219H-20V512Z" fill="url(#mhill)"/>
+    <path d="M-20 688c143-58 251-55 356-7 102 46 178 59 292 22 101-33 172-39 272-17v294H-20V688Z" fill="url(#mnear)"/>
+
+    <g fill="none" stroke="#f6e9d2" stroke-width="1.2" opacity=".34">
+        <path d="M-20 470c134-45 237-44 333-7 98 38 158 71 256 64 104-7 169-53 331-50"/>
+        <path d="M-20 550c135-37 239-34 336 2 97 36 158 65 257 57 102-8 169-45 327-43"/>
+        <path d="M-20 604c138-28 241-24 339 11 95 34 157 58 255 50 101-8 166-38 326-37"/>
+    </g>
+
+    <path d="M392 980c-7-101 23-177 76-236 37-41 81-70 133-94-67 52-109 103-126 159-17 55-8 111 11 171h-94Z" fill="#f6e9d2" opacity=".82"/>
+
+    <g transform="translate(194 606)">
+        <path d="M0 190V20" stroke="#f0dfc3" stroke-width="10" stroke-linecap="round"/>
+        <path d="M0 90C-60 90-91 55-91 10-33 10 0 45 0 90Z" fill="#97be91"/>
+        <path d="M4 60c50 0 75-30 75-71C29-11 4 19 4 60Z" fill="#d1ddcd"/>
+        <path d="M-2 140c42 0 63-26 63-62-42 0-63 26-63 62Z" fill="#febb36" opacity=".85"/>
+    </g>
+    <g transform="translate(728 748) scale(1.1)">
+        <path d="M0 160V18" stroke="#0a241c" stroke-width="8" stroke-linecap="round"/>
+        <path d="M0 76C-50 76-77 46-77 8-28 8 0 38 0 76Z" fill="#184939"/>
+        <path d="M3 50c42 0 63-25 63-60C24-10 3 15 3 50Z" fill="#97be91"/>
+    </g>
+
+    <g opacity=".32" fill="none" stroke="#f6e9d2" stroke-width="1.1">
+        <path d="M594 980c12-79 44-141 94-187 30-27 63-46 100-61-44 31-76 62-94 96-19 35-27 82-24 130"/>
+        <path d="M620 980c11-65 38-117 80-157 26-25 55-43 87-57-38 29-65 57-81 88-17 32-25 73-23 115"/>
+    </g>
+
+    <rect width="880" height="980" fill="url(#mdots)" opacity=".4"/>
+</svg>
